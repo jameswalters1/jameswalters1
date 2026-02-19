@@ -1,4 +1,9 @@
-## Hi there 👋
+### I'm James
+I'm a high school junior from Tennessee interested in **Economics**, **Data Science**, and **Music Production**.
+
+- 🔭 I’m currently working on: **College Tuition ROI Visualizer**
+- 🖥️ My rig: Ryzen 7 5800XT, Radeon 9060XT 16gb
+- 📫 Contact: james21604walters@gmail.com
 
 <!--
 **jameswalters1/jameswalters1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
