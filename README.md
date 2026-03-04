@@ -2,7 +2,7 @@
 I'm a high school junior from Tennessee interested in **Economics**, **Data Science**, and **Music Production**.
 
 - 🔭 I’m currently working on: **College Tuition ROI Visualizer**
-- 🖥️ My rig: Ryzen 7 5800XT, Radeon 9060XT 16gb
+- 🖥️ My PC: Ryzen 7 5800XT, Radeon 9060XT 16gb
 - 📫 Contact: james21604walters@gmail.com
 
 <!--
